@@ -11,3 +11,4 @@ Fontes doutrinárias: https://imucaoa.org/quem-somos/ e https://www.umc.org/en/c
 Fotografias: Unsplash, fontes dos ficheiros indicadas nos respetivos URLs de imagem. Licença: https://unsplash.com/license. As imagens são fotografias de terceiros e não identificam a congregação.
 # igreja-metodista-carvalho
 # igreja-metodista-carvalho
+# igreja-metodista-carvalho
