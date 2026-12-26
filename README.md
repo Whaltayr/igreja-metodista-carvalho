@@ -1,4 +1,4 @@
-# Igreja Metodista do Calvário
+# Igreja Baptista do Calvário
 
 Protótipo de website estático. Abra index.html no navegador ou execute `python3 -m http.server 8000` nesta pasta e aceda a http://localhost:8000.
 
@@ -9,6 +9,6 @@ Antes da publicação confirme a afiliação e doutrina com a liderança, a mora
 Fontes doutrinárias: https://imucaoa.org/quem-somos/ e https://www.umc.org/en/content/what-we-believe-what-it-means-to-be-united-methodist
 
 Fotografias: Unsplash, fontes dos ficheiros indicadas nos respetivos URLs de imagem. Licença: https://unsplash.com/license. As imagens são fotografias de terceiros e não identificam a congregação.
-# igreja-metodista-carvalho
-# igreja-metodista-carvalho
-# igreja-metodista-carvalho
+# igreja-Baptista-carvalho
+# igreja-Baptista-carvalho
+# igreja-Baptista-carvalho
